@@ -1,0 +1,44 @@
+langchain
+langchain-openai
+langchain-community
+chromadb
+openai
+tiktoken
+fastapi   # เพิ่มตัวนี้
+uvicorn   # เพิ่มตัวนี้ (server runner)
+
+
+
+
+### **Email Summary – HPE Support Update**
+
+**Product:**
+
+*   HPE ProLiant DL360p Gen8 Server
+*   **Serial Number:** SGH403B0RP
+
+### **HPE Support Case 1: 5400843328**
+
+*   **Issue:** Cache module fault (details/screenshots referenced by HPE).
+*   **Recommended Action:**
+    *   Replace **1 GB cache module with capacitor**.
+    *   **Required Downtime:** 1 hour.
+
+### **HPE Support Case 2: 5400847518**
+
+*   **Issue:** Physical memory error.
+    *   One **8 GB RDIMM** (Vendor: Hynix) installed at **PROC 1 DIMM 12** shows correct speed but has recorded correctable and uncorrectable errors.
+    *   All other DIMM slots are empty or not applicable.
+
+*   **Recommended Action:**
+    *   Replace **8 GB memory module** at **PROC 1 DIMM 12**.
+    *   **Required Downtime:** 1 hour.
+
+**Sender:**  
+Supasak Nawaruan  
+Global Technical Support  
+HPE Operations – Support Services Delivery
+
+If you want, I can also:
+
+*   Rewrite this summary for **management** or **customer communication**, or
